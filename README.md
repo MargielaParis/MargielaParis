@@ -91,9 +91,9 @@ drift-aware retraining.
 | **EventHub** <sub>SKALA team</sub> | Event-platform MSA with five services and Kafka; personalized recommendation that stacks collaborative-filtering KNN with an MLP to cover cold start (Hit@10 0.396 → 0.600) | Java, Spring Boot, JPA, Kafka, MariaDB, Python |
 | **KV-cache optimization review agent** <sub>SKALA team</sub> | LangGraph pipeline of 10 agents that evaluates KV-cache optimization techniques from four perspectives; three RAG agents benchmarked across chunking, embeddings (bge-m3, e5, Qwen3-Embedding), and query rewriting | Python, LangGraph, LangChain, Vector DB, RAGAS |
 | **TSA checkpoint forecasting** <sub>SKALA mini</sub> | FastAPI serving with an MLflow deployment gate, RMSE drift detection, warm-start retraining, and rule-based safe mode; cut service RMSE by 72.7% versus a static model during the COVID-19 collapse | Python, FastAPI, MLflow, LSTM, gradient boosting, Docker |
-| [**Zhang et al.**](https://github.com/MargielaParis/zhang-et-al) <sub>SKALA solo</sub> | Research-topic reader that finds overlapping prior work by embedding search over 10,326 papers; requirements, UI flow, OpenAPI, and ERD design | Service design, OpenAPI, DBML |
-| [**KBO Schedule API**](https://github.com/MargielaParis/Doosan-Schedule) | Automated collection and delivery of structured game schedules through a weekly GitHub Actions workflow and GitHub Pages | Python, JSON, GitHub Actions |
-| [**Front-end Systems Lab**](https://github.com/MargielaParis/skala-front) | Responsive vanilla web portal with modular weather API integration and progressive HTML/CSS/JavaScript exercises | HTML, CSS, JavaScript, Open-Meteo |
+| **Zhang et al.** <sub>SKALA solo</sub> | Research-topic reader that finds overlapping prior work by embedding search over 10,326 papers; requirements, UI flow, OpenAPI, and ERD design | Service design, OpenAPI, DBML |
+| **KBO Schedule API** | Automated collection and delivery of structured game schedules through a weekly GitHub Actions workflow and GitHub Pages | Python, JSON, GitHub Actions |
+| **Front-end Systems Lab** | Responsive vanilla web portal with modular weather API integration and progressive HTML/CSS/JavaScript exercises | HTML, CSS, JavaScript, Open-Meteo |
 | **Network security monitoring** | Four-person project combining graph-based features with deep learning for packet security monitoring | Python, PyTorch, PageRank, RWR |
 
 ## Toolkit
